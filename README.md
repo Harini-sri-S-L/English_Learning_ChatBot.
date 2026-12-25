@@ -137,3 +137,58 @@ docker start english-chatbot
 - Consistent application environment.
 - Persistent learning progress.
 - Easy distribution and deployment.
+## CI/CD Pipeline
+
+This project uses GitHub Actions to automate application testing, Docker image building and publication to Docker Hub.
+
+### Pipeline Workflow
+
+1. Developer pushes source code changes to GitHub.
+2. GitHub Actions automatically triggers the workflow.
+3. Python 3.11 and Python 3.12 environments are configured.
+4. Application dependencies are installed.
+5. All 31 automated test cases are executed in each environment.
+6. If all tests pass, the delivery job builds the Docker image for eligible main-branch runs.
+7. The Docker image is automatically published to Docker Hub.
+
+### Continuous Integration (CI)
+
+- Automated testing using pytest.
+- Multiple Python version compatibility testing.
+- Application integration testing.
+- Database and learning module validation.
+- Failed tests prevent Docker image publication.
+
+### Continuous Delivery (CD)
+
+- Secure Docker Hub authentication using GitHub Secrets.
+- Automated Docker image building.
+- Automatic image tagging using `latest` and Git commit SHA.
+- Automated image publication to Docker Hub.
+
+### Pipeline Triggers
+
+- Push to the main branch.
+- Pull requests targeting the main branch (testing only).
+- Manual workflow execution.
+
+### Workflow Configuration
+
+`.github/workflows/ci-cd.yml`
+
+### Security
+
+Docker Hub credentials are securely stored using GitHub Actions Secrets:
+
+- `DOCKERHUB_USERNAME`
+- `DOCKERHUB_TOKEN`
+
+No authentication credentials are stored in the source code.
+
+### Pipeline Status
+
+The pipeline execution status can be monitored in the Actions tab of the GitHub repository.
+
+### Docker Hub Repository
+
+https://hub.docker.com/r/harinisri2006/english-learning-chatbot
