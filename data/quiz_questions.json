@@ -1,0 +1,352 @@
+[
+  {
+    "id": "q01",
+    "question": "I ___ happy today.",
+    "options": ["am", "is", "are", "be"],
+    "answer": "am",
+    "explanation": "Use 'am' with the subject 'I'."
+  },
+  {
+    "id": "q02",
+    "question": "She ___ my sister.",
+    "options": ["is", "am", "are", "be"],
+    "answer": "is",
+    "explanation": "Use 'is' with one person such as 'she'."
+  },
+  {
+    "id": "q03",
+    "question": "They ___ at school now.",
+    "options": ["are", "is", "am", "be"],
+    "answer": "are",
+    "explanation": "Use 'are' with 'they'."
+  },
+  {
+    "id": "q04",
+    "question": "He ___ to work every day.",
+    "options": ["goes", "go", "going", "went"],
+    "answer": "goes",
+    "explanation": "In the present tense, add 'es' to 'go' with 'he'."
+  },
+  {
+    "id": "q05",
+    "question": "My brother ___ football on Saturdays.",
+    "options": ["plays", "play", "playing", "played"],
+    "answer": "plays",
+    "explanation": "Use a verb ending in 's' with one person in the present tense."
+  },
+  {
+    "id": "q06",
+    "question": "We ___ English every day.",
+    "options": ["study", "studies", "studying", "studied"],
+    "answer": "study",
+    "explanation": "Use the basic verb with 'we' in the present tense."
+  },
+  {
+    "id": "q07",
+    "question": "She ___ coffee.",
+    "options": ["does not like", "do not likes", "not likes", "does not likes"],
+    "answer": "does not like",
+    "explanation": "After 'does not', use the basic form 'like'."
+  },
+  {
+    "id": "q08",
+    "question": "___ you like music?",
+    "options": ["Do", "Does", "Is", "Are"],
+    "answer": "Do",
+    "explanation": "Use 'do' to ask a present-tense question with 'you'."
+  },
+  {
+    "id": "q09",
+    "question": "He ___ a new book now.",
+    "options": ["has", "have", "haves", "having"],
+    "answer": "has",
+    "explanation": "Use 'has' with 'he'."
+  },
+  {
+    "id": "q10",
+    "question": "I ___ two sisters.",
+    "options": ["have", "has", "having", "am have"],
+    "answer": "have",
+    "explanation": "Use 'have' with 'I'."
+  },
+  {
+    "id": "q11",
+    "question": "There ___ one apple on the table.",
+    "options": ["is", "are", "am", "be"],
+    "answer": "is",
+    "explanation": "Use 'is' when there is one thing."
+  },
+  {
+    "id": "q12",
+    "question": "There ___ three chairs in the room.",
+    "options": ["are", "is", "am", "be"],
+    "answer": "are",
+    "explanation": "Use 'are' when there is more than one thing."
+  },
+  {
+    "id": "q13",
+    "question": "Choose the correct a/an article: ___ apple.",
+    "options": ["an", "a", "the", "some"],
+    "answer": "an",
+    "explanation": "Use 'an' before a word that begins with a vowel sound."
+  },
+  {
+    "id": "q14",
+    "question": "Choose the correct a/an article: ___ book.",
+    "options": ["a", "an", "the", "some"],
+    "answer": "a",
+    "explanation": "Use 'a' before a word that begins with a consonant sound."
+  },
+  {
+    "id": "q15",
+    "question": "What is the plural of 'child'?",
+    "options": ["children", "childs", "childes", "child"],
+    "answer": "children",
+    "explanation": "The plural of 'child' is the special form 'children'."
+  },
+  {
+    "id": "q16",
+    "question": "One box, two ___.",
+    "options": ["boxes", "boxs", "box", "boxies"],
+    "answer": "boxes",
+    "explanation": "Most words ending in 'x' add 'es' to make the plural."
+  },
+  {
+    "id": "q17",
+    "question": "These ___ my shoes.",
+    "options": ["are", "is", "am", "be"],
+    "answer": "are",
+    "explanation": "Use 'are' with the plural word 'these'."
+  },
+  {
+    "id": "q18",
+    "question": "This is ___ pen. I own it.",
+    "options": ["my", "mine", "me", "I"],
+    "answer": "my",
+    "explanation": "Use 'my' before a thing you own."
+  },
+  {
+    "id": "q19",
+    "question": "The cat is below the table. It is ___ the table.",
+    "options": ["under", "between", "above", "through"],
+    "answer": "under",
+    "explanation": "'Under' means below something."
+  },
+  {
+    "id": "q20",
+    "question": "I go to bed ___ 10 p.m.",
+    "options": ["at", "on", "in", "by"],
+    "answer": "at",
+    "explanation": "Use 'at' with a specific clock time."
+  },
+  {
+    "id": "q21",
+    "question": "We have English class ___ Monday.",
+    "options": ["on", "at", "in", "by"],
+    "answer": "on",
+    "explanation": "Use 'on' with days of the week."
+  },
+  {
+    "id": "q22",
+    "question": "My birthday is ___ July.",
+    "options": ["in", "on", "at", "by"],
+    "answer": "in",
+    "explanation": "Use 'in' with months."
+  },
+  {
+    "id": "q23",
+    "question": "Yesterday, I ___ to the park.",
+    "options": ["went", "go", "goes", "going"],
+    "answer": "went",
+    "explanation": "'Went' is the past form of the verb 'go'."
+  },
+  {
+    "id": "q24",
+    "question": "She ___ a cake yesterday.",
+    "options": ["made", "makes", "make", "making"],
+    "answer": "made",
+    "explanation": "'Made' is the past form of the verb 'make'."
+  },
+  {
+    "id": "q25",
+    "question": "We ___ television last night.",
+    "options": ["watched", "watch", "watches", "watching"],
+    "answer": "watched",
+    "explanation": "Use the past form 'watched' for an action finished last night."
+  },
+  {
+    "id": "q26",
+    "question": "They ___ not at home yesterday.",
+    "options": ["were", "was", "are", "is"],
+    "answer": "were",
+    "explanation": "Use 'were' with 'they' when talking about the past."
+  },
+  {
+    "id": "q27",
+    "question": "I ___ not see him yesterday.",
+    "options": ["did", "do", "does", "was"],
+    "answer": "did",
+    "explanation": "Use 'did not' for a negative sentence about the past."
+  },
+  {
+    "id": "q28",
+    "question": "He ___ playing now.",
+    "options": ["is", "are", "am", "be"],
+    "answer": "is",
+    "explanation": "Use 'is' with 'he' for an action happening now."
+  },
+  {
+    "id": "q29",
+    "question": "They ___ studying right now.",
+    "options": ["are", "is", "am", "be"],
+    "answer": "are",
+    "explanation": "Use 'are' with 'they' for an action happening now."
+  },
+  {
+    "id": "q30",
+    "question": "Look! The baby ___ sleeping.",
+    "options": ["is", "are", "am", "be"],
+    "answer": "is",
+    "explanation": "Use 'is' with one person or thing doing something now."
+  },
+  {
+    "id": "q31",
+    "question": "I can ___ fast.",
+    "options": ["run", "runs", "ran", "running"],
+    "answer": "run",
+    "explanation": "Use the basic verb after 'can'."
+  },
+  {
+    "id": "q32",
+    "question": "She can ___ a bike.",
+    "options": ["ride", "rides", "rode", "riding"],
+    "answer": "ride",
+    "explanation": "Use the basic verb after 'can', even with 'she'."
+  },
+  {
+    "id": "q33",
+    "question": "You ___ wear a seat belt in a car. It is a good idea.",
+    "options": ["should", "should to", "are", "does"],
+    "answer": "should",
+    "explanation": "Use 'should' to give advice. Do not add 'to' before the verb."
+  },
+  {
+    "id": "q34",
+    "question": "You ___ smoke here. It is not allowed.",
+    "options": ["must not", "must", "should to", "are not"],
+    "answer": "must not",
+    "explanation": "Use 'must not' to say that something is not allowed."
+  },
+  {
+    "id": "q35",
+    "question": "There is not ___ milk in the fridge.",
+    "options": ["any", "many", "a", "few"],
+    "answer": "any",
+    "explanation": "Use 'any' in many negative sentences."
+  },
+  {
+    "id": "q36",
+    "question": "Would you like ___ water?",
+    "options": ["some", "many", "few", "an"],
+    "answer": "some",
+    "explanation": "Use 'some' when politely offering an amount of something."
+  },
+  {
+    "id": "q37",
+    "question": "How ___ books do you have?",
+    "options": ["many", "much", "any", "some"],
+    "answer": "many",
+    "explanation": "Use 'many' with things you can count, such as books."
+  },
+  {
+    "id": "q38",
+    "question": "How ___ sugar do we need?",
+    "options": ["much", "many", "few", "several"],
+    "answer": "much",
+    "explanation": "Use 'much' with things we do not usually count one by one, such as sugar."
+  },
+  {
+    "id": "q39",
+    "question": "The elephant is ___ than a mouse.",
+    "options": ["bigger", "big", "biggest", "more big"],
+    "answer": "bigger",
+    "explanation": "Use 'bigger' to compare two things."
+  },
+  {
+    "id": "q40",
+    "question": "My bag is ___ than yours.",
+    "options": ["heavier", "heavy", "heaviest", "more heavy"],
+    "answer": "heavier",
+    "explanation": "Change the 'y' to 'i' and add 'er' to compare 'heavy'."
+  },
+  {
+    "id": "q41",
+    "question": "This is the ___ movie I have ever seen.",
+    "options": ["best", "better", "good", "well"],
+    "answer": "best",
+    "explanation": "'Best' compares one thing with all the others."
+  },
+  {
+    "id": "q42",
+    "question": "Tom is as tall ___ his brother.",
+    "options": ["as", "than", "then", "like"],
+    "answer": "as",
+    "explanation": "Use 'as ... as' to say two things are equal in a quality."
+  },
+  {
+    "id": "q43",
+    "question": "My sister is older ___ me.",
+    "options": ["than", "then", "as", "that"],
+    "answer": "than",
+    "explanation": "Use 'than' when comparing two people or things."
+  },
+  {
+    "id": "q44",
+    "question": "I have lived here ___ 2020.",
+    "options": ["since", "for", "at", "during"],
+    "answer": "since",
+    "explanation": "Use 'since' with the time when something began."
+  },
+  {
+    "id": "q45",
+    "question": "I have waited ___ two hours.",
+    "options": ["for", "since", "at", "on"],
+    "answer": "for",
+    "explanation": "Use 'for' with how long something has lasted."
+  },
+  {
+    "id": "q46",
+    "question": "The teacher spoke ___. Her words were easy to understand.",
+    "options": ["clearly", "clear", "clearness", "clearest"],
+    "answer": "clearly",
+    "explanation": "Use the adverb 'clearly' to describe how someone speaks."
+  },
+  {
+    "id": "q47",
+    "question": "The students listened ___. They paid close attention.",
+    "options": ["carefully", "careful", "care", "cares"],
+    "answer": "carefully",
+    "explanation": "Use the adverb 'carefully' to describe how someone listens."
+  },
+  {
+    "id": "q48",
+    "question": "We arrived ___ the airport early.",
+    "options": ["at", "on", "in", "to"],
+    "answer": "at",
+    "explanation": "We usually say 'arrive at' for a specific place such as an airport."
+  },
+  {
+    "id": "q49",
+    "question": "She is interested ___ science.",
+    "options": ["in", "on", "at", "for"],
+    "answer": "in",
+    "explanation": "The usual phrase is 'interested in'."
+  },
+  {
+    "id": "q50",
+    "question": "I went to school ___ bus.",
+    "options": ["by", "on", "with", "at"],
+    "answer": "by",
+    "explanation": "Use 'by' to say how you travel, such as 'by bus'."
+  }
+]

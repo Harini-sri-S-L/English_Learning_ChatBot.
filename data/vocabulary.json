@@ -1,0 +1,802 @@
+[
+  {
+    "word": "apple",
+    "level": "Beginner",
+    "meaning": "a round fruit that can be red, green, or yellow",
+    "example": "I eat an apple after lunch.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "book",
+    "level": "Beginner",
+    "meaning": "pages with words or pictures that you can read",
+    "example": "She reads a book before bed.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "friend",
+    "level": "Beginner",
+    "meaning": "a person you know and like",
+    "example": "My friend walks to school with me.",
+    "synonyms": ["pal"],
+    "antonyms": []
+  },
+  {
+    "word": "happy",
+    "level": "Beginner",
+    "meaning": "feeling pleased or glad",
+    "example": "I feel happy when I play with my dog.",
+    "synonyms": ["glad", "cheerful"],
+    "antonyms": ["sad"]
+  },
+  {
+    "word": "house",
+    "level": "Beginner",
+    "meaning": "a building where people live",
+    "example": "Their house has a blue door.",
+    "synonyms": ["home"],
+    "antonyms": []
+  },
+  {
+    "word": "water",
+    "level": "Beginner",
+    "meaning": "the clear liquid that people drink",
+    "example": "Please drink a glass of water.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "school",
+    "level": "Beginner",
+    "meaning": "a place where children learn",
+    "example": "We study English at school.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "family",
+    "level": "Beginner",
+    "meaning": "a group of people who are related to one another",
+    "example": "My family eats dinner together.",
+    "synonyms": ["relatives"],
+    "antonyms": []
+  },
+  {
+    "word": "food",
+    "level": "Beginner",
+    "meaning": "things that people or animals eat",
+    "example": "We bought food at the market.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "learn",
+    "level": "Beginner",
+    "meaning": "to get knowledge or a new skill",
+    "example": "I learn a new English word every day.",
+    "synonyms": ["study"],
+    "antonyms": ["forget"]
+  },
+  {
+    "word": "morning",
+    "level": "Beginner",
+    "meaning": "the early part of the day",
+    "example": "We go for a walk in the morning.",
+    "synonyms": [],
+    "antonyms": ["evening"]
+  },
+  {
+    "word": "help",
+    "level": "Beginner",
+    "meaning": "to make something easier for someone",
+    "example": "Can you help me carry this bag?",
+    "synonyms": ["assist"],
+    "antonyms": ["hinder"]
+  },
+  {
+    "word": "play",
+    "level": "Beginner",
+    "meaning": "to do something for fun",
+    "example": "The children play in the garden.",
+    "synonyms": ["have fun"],
+    "antonyms": ["work"]
+  },
+  {
+    "word": "small",
+    "level": "Beginner",
+    "meaning": "little in size",
+    "example": "A small bird sat on the wall.",
+    "synonyms": ["little", "tiny"],
+    "antonyms": ["big", "large"]
+  },
+  {
+    "word": "big",
+    "level": "Beginner",
+    "meaning": "large in size",
+    "example": "They live in a big house.",
+    "synonyms": ["large"],
+    "antonyms": ["small", "little"]
+  },
+  {
+    "word": "clean",
+    "level": "Beginner",
+    "meaning": "not dirty",
+    "example": "Please keep your room clean.",
+    "synonyms": ["tidy"],
+    "antonyms": ["dirty"]
+  },
+  {
+    "word": "fast",
+    "level": "Beginner",
+    "meaning": "moving or happening quickly",
+    "example": "That bicycle is very fast.",
+    "synonyms": ["quick"],
+    "antonyms": ["slow"]
+  },
+  {
+    "word": "slow",
+    "level": "Beginner",
+    "meaning": "moving or happening without speed",
+    "example": "The turtle is slow but steady.",
+    "synonyms": ["unhurried"],
+    "antonyms": ["fast", "quick"]
+  },
+  {
+    "word": "easy",
+    "level": "Beginner",
+    "meaning": "not difficult to do or understand",
+    "example": "This question is easy for me.",
+    "synonyms": ["simple"],
+    "antonyms": ["difficult", "hard"]
+  },
+  {
+    "word": "difficult",
+    "level": "Beginner",
+    "meaning": "not easy to do or understand",
+    "example": "The last puzzle was difficult.",
+    "synonyms": ["hard"],
+    "antonyms": ["easy", "simple"]
+  },
+  {
+    "word": "kind",
+    "level": "Beginner",
+    "meaning": "friendly and caring toward other people",
+    "example": "Our kind teacher helps every student.",
+    "synonyms": ["friendly", "caring"],
+    "antonyms": ["unkind"]
+  },
+  {
+    "word": "work",
+    "level": "Beginner",
+    "meaning": "to do a job or task",
+    "example": "My parents work in the city.",
+    "synonyms": ["labor"],
+    "antonyms": ["rest"]
+  },
+  {
+    "word": "walk",
+    "level": "Beginner",
+    "meaning": "to move forward on your feet",
+    "example": "We walk to the shop together.",
+    "synonyms": ["stroll"],
+    "antonyms": []
+  },
+  {
+    "word": "talk",
+    "level": "Beginner",
+    "meaning": "to say words to another person",
+    "example": "I talk with my friend after class.",
+    "synonyms": ["speak", "chat"],
+    "antonyms": ["be silent"]
+  },
+  {
+    "word": "read",
+    "level": "Beginner",
+    "meaning": "to look at written words and understand them",
+    "example": "Please read this short story.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "write",
+    "level": "Beginner",
+    "meaning": "to make words or letters with a pen or keyboard",
+    "example": "I write a note to my teacher.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "listen",
+    "level": "Beginner",
+    "meaning": "to pay attention to a sound or someone speaking",
+    "example": "Listen carefully to the song.",
+    "synonyms": ["hear"],
+    "antonyms": []
+  },
+  {
+    "word": "speak",
+    "level": "Beginner",
+    "meaning": "to say words using your voice",
+    "example": "We speak English in our practice group.",
+    "synonyms": ["talk"],
+    "antonyms": ["be silent"]
+  },
+  {
+    "word": "city",
+    "level": "Beginner",
+    "meaning": "a large place where many people live and work",
+    "example": "The city has a busy train station.",
+    "synonyms": [],
+    "antonyms": ["countryside"]
+  },
+  {
+    "word": "shop",
+    "level": "Beginner",
+    "meaning": "a place where people buy things",
+    "example": "I bought a notebook at the shop.",
+    "synonyms": ["store"],
+    "antonyms": []
+  },
+  {
+    "word": "money",
+    "level": "Beginner",
+    "meaning": "what people use to pay for things",
+    "example": "He saved his money to buy a ball.",
+    "synonyms": ["cash"],
+    "antonyms": []
+  },
+  {
+    "word": "time",
+    "level": "Beginner",
+    "meaning": "what we measure in seconds, minutes, and hours",
+    "example": "What time does the lesson start?",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "today",
+    "level": "Beginner",
+    "meaning": "on this day",
+    "example": "Today we are learning five new words.",
+    "synonyms": [],
+    "antonyms": ["yesterday", "tomorrow"]
+  },
+  {
+    "word": "beautiful",
+    "level": "Beginner",
+    "meaning": "very pleasing to look at",
+    "example": "The garden is beautiful in spring.",
+    "synonyms": ["pretty", "lovely"],
+    "antonyms": ["ugly"]
+  },
+  {
+    "word": "achieve",
+    "level": "Intermediate",
+    "meaning": "to succeed in doing something after effort",
+    "example": "She worked hard to achieve her goal.",
+    "synonyms": ["accomplish", "attain"],
+    "antonyms": ["fail"]
+  },
+  {
+    "word": "advice",
+    "level": "Intermediate",
+    "meaning": "an idea that may help someone decide what to do",
+    "example": "My coach gave me useful advice.",
+    "synonyms": ["guidance", "suggestion"],
+    "antonyms": []
+  },
+  {
+    "word": "improve",
+    "level": "Intermediate",
+    "meaning": "to become better or make something better",
+    "example": "Reading every day can improve your English.",
+    "synonyms": ["develop", "enhance"],
+    "antonyms": ["worsen"]
+  },
+  {
+    "word": "describe",
+    "level": "Intermediate",
+    "meaning": "to explain what someone or something is like",
+    "example": "Can you describe your new classroom?",
+    "synonyms": ["explain", "portray"],
+    "antonyms": []
+  },
+  {
+    "word": "decide",
+    "level": "Intermediate",
+    "meaning": "to choose after thinking about something",
+    "example": "We need to decide which book to read.",
+    "synonyms": ["choose", "determine"],
+    "antonyms": ["hesitate"]
+  },
+  {
+    "word": "explain",
+    "level": "Intermediate",
+    "meaning": "to make an idea clear by giving details",
+    "example": "The teacher will explain the new rule.",
+    "synonyms": ["clarify", "describe"],
+    "antonyms": ["confuse"]
+  },
+  {
+    "word": "invite",
+    "level": "Intermediate",
+    "meaning": "to ask someone to come to an event or place",
+    "example": "I will invite my cousin to the party.",
+    "synonyms": ["ask", "welcome"],
+    "antonyms": ["exclude"]
+  },
+  {
+    "word": "journey",
+    "level": "Intermediate",
+    "meaning": "a trip from one place to another",
+    "example": "Their journey by train took three hours.",
+    "synonyms": ["trip", "voyage"],
+    "antonyms": []
+  },
+  {
+    "word": "local",
+    "level": "Intermediate",
+    "meaning": "connected with a nearby place",
+    "example": "We buy fruit from a local farmer.",
+    "synonyms": ["nearby", "regional"],
+    "antonyms": ["distant", "foreign"]
+  },
+  {
+    "word": "notice",
+    "level": "Intermediate",
+    "meaning": "to see or become aware of something",
+    "example": "Did you notice the new sign?",
+    "synonyms": ["observe", "spot"],
+    "antonyms": ["overlook"]
+  },
+  {
+    "word": "polite",
+    "level": "Intermediate",
+    "meaning": "showing good manners and respect",
+    "example": "It is polite to say thank you.",
+    "synonyms": ["courteous", "respectful"],
+    "antonyms": ["rude", "impolite"]
+  },
+  {
+    "word": "prepare",
+    "level": "Intermediate",
+    "meaning": "to get ready for something",
+    "example": "We prepare our bags the night before a trip.",
+    "synonyms": ["get ready", "organize"],
+    "antonyms": ["neglect"]
+  },
+  {
+    "word": "promise",
+    "level": "Intermediate",
+    "meaning": "to say that you will surely do something",
+    "example": "I promise to return your book tomorrow.",
+    "synonyms": ["pledge", "assure"],
+    "antonyms": []
+  },
+  {
+    "word": "quiet",
+    "level": "Intermediate",
+    "meaning": "making little or no sound",
+    "example": "The library is a quiet place to study.",
+    "synonyms": ["silent", "peaceful"],
+    "antonyms": ["noisy", "loud"]
+  },
+  {
+    "word": "reason",
+    "level": "Intermediate",
+    "meaning": "an explanation for why something happens or is done",
+    "example": "What is the reason for your visit?",
+    "synonyms": ["cause", "explanation"],
+    "antonyms": []
+  },
+  {
+    "word": "receive",
+    "level": "Intermediate",
+    "meaning": "to get something that someone gives or sends",
+    "example": "I receive a letter from my friend.",
+    "synonyms": ["get", "accept"],
+    "antonyms": ["send", "give"]
+  },
+  {
+    "word": "return",
+    "level": "Intermediate",
+    "meaning": "to go or bring something back",
+    "example": "Please return the library book on Friday.",
+    "synonyms": ["come back", "give back"],
+    "antonyms": ["leave"]
+  },
+  {
+    "word": "share",
+    "level": "Intermediate",
+    "meaning": "to give part of what you have to another person",
+    "example": "The children share their toys.",
+    "synonyms": ["divide", "give"],
+    "antonyms": ["keep"]
+  },
+  {
+    "word": "skill",
+    "level": "Intermediate",
+    "meaning": "the ability to do something well",
+    "example": "Cooking is a useful skill.",
+    "synonyms": ["ability", "talent"],
+    "antonyms": []
+  },
+  {
+    "word": "support",
+    "level": "Intermediate",
+    "meaning": "to help someone or something",
+    "example": "My friends support me when I feel nervous.",
+    "synonyms": ["help", "assist"],
+    "antonyms": ["oppose"]
+  },
+  {
+    "word": "travel",
+    "level": "Intermediate",
+    "meaning": "to go from one place to another",
+    "example": "They travel by bus to visit their grandparents.",
+    "synonyms": ["journey", "tour"],
+    "antonyms": ["stay"]
+  },
+  {
+    "word": "useful",
+    "level": "Intermediate",
+    "meaning": "helpful for doing or learning something",
+    "example": "This map is useful when we walk in the city.",
+    "synonyms": ["helpful", "practical"],
+    "antonyms": ["useless"]
+  },
+  {
+    "word": "usually",
+    "level": "Intermediate",
+    "meaning": "in most situations or on most days",
+    "example": "I usually eat breakfast at seven.",
+    "synonyms": ["normally", "typically"],
+    "antonyms": ["rarely", "seldom"]
+  },
+  {
+    "word": "healthy",
+    "level": "Intermediate",
+    "meaning": "well and not sick",
+    "example": "Fresh vegetables are part of a healthy meal.",
+    "synonyms": ["well", "fit"],
+    "antonyms": ["unhealthy", "ill"]
+  },
+  {
+    "word": "exercise",
+    "level": "Intermediate",
+    "meaning": "an activity that helps keep your body strong",
+    "example": "A short walk is good exercise.",
+    "synonyms": ["workout", "training"],
+    "antonyms": []
+  },
+  {
+    "word": "environment",
+    "level": "Intermediate",
+    "meaning": "the natural world around us",
+    "example": "We can help the environment by planting trees.",
+    "synonyms": ["surroundings", "nature"],
+    "antonyms": []
+  },
+  {
+    "word": "community",
+    "level": "Intermediate",
+    "meaning": "people who live in the same area or share an interest",
+    "example": "Our community has a small library.",
+    "synonyms": ["neighborhood", "group"],
+    "antonyms": []
+  },
+  {
+    "word": "culture",
+    "level": "Intermediate",
+    "meaning": "the customs, art, and way of life of a group",
+    "example": "Food is an important part of many cultures.",
+    "synonyms": ["tradition", "way of life"],
+    "antonyms": []
+  },
+  {
+    "word": "education",
+    "level": "Intermediate",
+    "meaning": "the process of learning and teaching",
+    "example": "Education can help people reach their goals.",
+    "synonyms": ["schooling", "learning"],
+    "antonyms": []
+  },
+  {
+    "word": "confident",
+    "level": "Intermediate",
+    "meaning": "feeling sure that you can do something",
+    "example": "She feels confident speaking English with her class.",
+    "synonyms": ["self-assured", "certain"],
+    "antonyms": ["unsure", "insecure"]
+  },
+  {
+    "word": "curious",
+    "level": "Intermediate",
+    "meaning": "wanting to learn or know more about something",
+    "example": "The curious student asked many questions.",
+    "synonyms": ["interested", "inquisitive"],
+    "antonyms": ["uninterested"]
+  },
+  {
+    "word": "solve",
+    "level": "Intermediate",
+    "meaning": "to find an answer to a problem",
+    "example": "We worked together to solve the puzzle.",
+    "synonyms": ["work out", "resolve"],
+    "antonyms": ["complicate"]
+  },
+  {
+    "word": "borrow",
+    "level": "Intermediate",
+    "meaning": "to use something that belongs to someone else and give it back later",
+    "example": "May I borrow your pencil for a minute?",
+    "synonyms": ["use temporarily"],
+    "antonyms": ["lend"]
+  },
+  {
+    "word": "accurate",
+    "level": "Advanced",
+    "meaning": "correct and without mistakes",
+    "example": "Please make sure the information is accurate.",
+    "synonyms": ["correct", "precise"],
+    "antonyms": ["inaccurate", "incorrect"]
+  },
+  {
+    "word": "adapt",
+    "level": "Advanced",
+    "meaning": "to change to fit a new situation",
+    "example": "Plants adapt to changes in their environment.",
+    "synonyms": ["adjust", "modify"],
+    "antonyms": ["resist"]
+  },
+  {
+    "word": "analyze",
+    "level": "Advanced",
+    "meaning": "to study something carefully to understand it",
+    "example": "The class will analyze the story's main idea.",
+    "synonyms": ["examine", "study"],
+    "antonyms": []
+  },
+  {
+    "word": "approach",
+    "level": "Advanced",
+    "meaning": "a way of dealing with a task or problem",
+    "example": "We tried a new approach to learning vocabulary.",
+    "synonyms": ["method", "way"],
+    "antonyms": []
+  },
+  {
+    "word": "benefit",
+    "level": "Advanced",
+    "meaning": "a good or helpful result",
+    "example": "One benefit of reading is learning new words.",
+    "synonyms": ["advantage", "gain"],
+    "antonyms": ["disadvantage", "harm"]
+  },
+  {
+    "word": "challenge",
+    "level": "Advanced",
+    "meaning": "a difficult task that tests your ability",
+    "example": "Speaking to a group was a challenge for him.",
+    "synonyms": ["difficulty", "test"],
+    "antonyms": ["ease"]
+  },
+  {
+    "word": "communicate",
+    "level": "Advanced",
+    "meaning": "to share information or ideas with someone",
+    "example": "Pictures can help people communicate across languages.",
+    "synonyms": ["talk", "express"],
+    "antonyms": []
+  },
+  {
+    "word": "consequence",
+    "level": "Advanced",
+    "meaning": "a result of an action or decision",
+    "example": "One consequence of missing the bus was arriving late.",
+    "synonyms": ["result", "outcome"],
+    "antonyms": ["cause"]
+  },
+  {
+    "word": "consider",
+    "level": "Advanced",
+    "meaning": "to think carefully about something",
+    "example": "Please consider all the choices before you decide.",
+    "synonyms": ["think about", "reflect on"],
+    "antonyms": ["ignore"]
+  },
+  {
+    "word": "contribute",
+    "level": "Advanced",
+    "meaning": "to give or do something to help a group or cause",
+    "example": "Each student can contribute one idea to the project.",
+    "synonyms": ["give", "add"],
+    "antonyms": ["withhold"]
+  },
+  {
+    "word": "creative",
+    "level": "Advanced",
+    "meaning": "able to make new or original things",
+    "example": "The creative team designed a fun poster.",
+    "synonyms": ["inventive", "imaginative"],
+    "antonyms": ["unimaginative"]
+  },
+  {
+    "word": "efficient",
+    "level": "Advanced",
+    "meaning": "working well without wasting time or effort",
+    "example": "A clear plan helps the group work efficiently.",
+    "synonyms": ["effective", "productive"],
+    "antonyms": ["inefficient", "wasteful"]
+  },
+  {
+    "word": "establish",
+    "level": "Advanced",
+    "meaning": "to start or create something that is meant to last",
+    "example": "The town established a new reading club.",
+    "synonyms": ["found", "create"],
+    "antonyms": ["abolish"]
+  },
+  {
+    "word": "evaluate",
+    "level": "Advanced",
+    "meaning": "to judge how good, useful, or successful something is",
+    "example": "We evaluate our answers after the quiz.",
+    "synonyms": ["assess", "judge"],
+    "antonyms": []
+  },
+  {
+    "word": "evidence",
+    "level": "Advanced",
+    "meaning": "facts or information that show whether something is true",
+    "example": "The student used evidence from the text in her answer.",
+    "synonyms": ["proof", "information"],
+    "antonyms": []
+  },
+  {
+    "word": "flexible",
+    "level": "Advanced",
+    "meaning": "able to change or bend easily when needed",
+    "example": "Our flexible schedule gives us time to practise.",
+    "synonyms": ["adaptable", "adjustable"],
+    "antonyms": ["rigid", "inflexible"]
+  },
+  {
+    "word": "frequent",
+    "level": "Advanced",
+    "meaning": "happening often",
+    "example": "Frequent practice can help you remember new words.",
+    "synonyms": ["common", "regular"],
+    "antonyms": ["rare", "infrequent"]
+  },
+  {
+    "word": "significant",
+    "level": "Advanced",
+    "meaning": "important or large enough to be noticed",
+    "example": "The team made significant progress this month.",
+    "synonyms": ["important", "meaningful"],
+    "antonyms": ["insignificant", "minor"]
+  },
+  {
+    "word": "impact",
+    "level": "Advanced",
+    "meaning": "a strong effect that something has on a person or situation",
+    "example": "A kind teacher can have a positive impact on a student.",
+    "synonyms": ["effect", "influence"],
+    "antonyms": []
+  },
+  {
+    "word": "maintain",
+    "level": "Advanced",
+    "meaning": "to keep something in good condition or continue doing it",
+    "example": "It is helpful to maintain a regular study routine.",
+    "synonyms": ["keep", "preserve"],
+    "antonyms": ["neglect"]
+  },
+  {
+    "word": "method",
+    "level": "Advanced",
+    "meaning": "a planned way of doing something",
+    "example": "This method helps me remember new vocabulary.",
+    "synonyms": ["technique", "approach"],
+    "antonyms": []
+  },
+  {
+    "word": "opportunity",
+    "level": "Advanced",
+    "meaning": "a good chance to do or achieve something",
+    "example": "The class gave me an opportunity to practise speaking.",
+    "synonyms": ["chance", "possibility"],
+    "antonyms": []
+  },
+  {
+    "word": "particular",
+    "level": "Advanced",
+    "meaning": "specific or special among a group",
+    "example": "Is there a particular book you would like to read?",
+    "synonyms": ["specific", "certain"],
+    "antonyms": ["general"]
+  },
+  {
+    "word": "perspective",
+    "level": "Advanced",
+    "meaning": "a way of thinking about or understanding something",
+    "example": "Talking with others can show us a different perspective.",
+    "synonyms": ["viewpoint", "opinion"],
+    "antonyms": []
+  },
+  {
+    "word": "potential",
+    "level": "Advanced",
+    "meaning": "the ability or chance to develop or succeed",
+    "example": "Every learner has the potential to improve.",
+    "synonyms": ["possibility", "promise"],
+    "antonyms": []
+  },
+  {
+    "word": "require",
+    "level": "Advanced",
+    "meaning": "to need something or make it necessary",
+    "example": "This recipe will require two cups of flour.",
+    "synonyms": ["need", "demand"],
+    "antonyms": []
+  },
+  {
+    "word": "resource",
+    "level": "Advanced",
+    "meaning": "something useful that helps you do or learn something",
+    "example": "The library is a helpful resource for students.",
+    "synonyms": ["tool", "supply"],
+    "antonyms": []
+  },
+  {
+    "word": "strategy",
+    "level": "Advanced",
+    "meaning": "a plan designed to reach a goal",
+    "example": "Her strategy is to practise ten minutes each day.",
+    "synonyms": ["plan", "approach"],
+    "antonyms": []
+  },
+  {
+    "word": "structure",
+    "level": "Advanced",
+    "meaning": "the way parts of something are arranged",
+    "example": "The structure of the essay is easy to follow.",
+    "synonyms": ["form", "organization"],
+    "antonyms": ["disorder"]
+  },
+  {
+    "word": "substantial",
+    "level": "Advanced",
+    "meaning": "large or important enough to matter",
+    "example": "A substantial amount of rain fell overnight.",
+    "synonyms": ["considerable", "significant"],
+    "antonyms": ["small", "slight"]
+  },
+  {
+    "word": "valid",
+    "level": "Advanced",
+    "meaning": "reasonable, correct, or acceptable",
+    "example": "The teacher gave a valid reason for changing the date.",
+    "synonyms": ["sound", "acceptable"],
+    "antonyms": ["invalid", "unsound"]
+  },
+  {
+    "word": "variety",
+    "level": "Advanced",
+    "meaning": "a number of different things or types",
+    "example": "The market sells a variety of fresh fruit.",
+    "synonyms": ["range", "selection"],
+    "antonyms": ["sameness"]
+  },
+  {
+    "word": "sustainable",
+    "level": "Advanced",
+    "meaning": "able to continue for a long time without causing harm",
+    "example": "Walking is a sustainable way to travel short distances.",
+    "synonyms": ["lasting", "renewable"],
+    "antonyms": ["unsustainable"]
+  }
+]

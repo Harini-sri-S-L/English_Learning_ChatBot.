@@ -1,0 +1,218 @@
+[
+  {
+    "category": "Greetings",
+    "sentence": "Good morning!",
+    "meaning": "I am greeting you at the start of the day.",
+    "situation": "Say this when you meet someone in the morning."
+  },
+  {
+    "category": "Greetings",
+    "sentence": "How are you today?",
+    "meaning": "I am asking how you feel or how your day is going.",
+    "situation": "Ask this after saying hello to someone."
+  },
+  {
+    "category": "Greetings",
+    "sentence": "I am fine, thank you.",
+    "meaning": "I feel well, and I am being polite.",
+    "situation": "Use this to answer when someone asks how you are."
+  },
+  {
+    "category": "Greetings",
+    "sentence": "Nice to meet you.",
+    "meaning": "I am happy that we have met.",
+    "situation": "Say this when someone introduces themselves to you."
+  },
+  {
+    "category": "Greetings",
+    "sentence": "Have a lovely day!",
+    "meaning": "I hope your day is very nice.",
+    "situation": "Say this when you are saying goodbye."
+  },
+  {
+    "category": "Greetings",
+    "sentence": "See you soon.",
+    "meaning": "I expect that we will meet again soon.",
+    "situation": "Use this when saying goodbye to someone you will meet again."
+  },
+  {
+    "category": "Shopping",
+    "sentence": "How much does this cost?",
+    "meaning": "I want to know the price of this item.",
+    "situation": "Ask this when you want to buy something in a shop."
+  },
+  {
+    "category": "Shopping",
+    "sentence": "Can I pay by card?",
+    "meaning": "I want to know if I can use a bank card to pay.",
+    "situation": "Ask this at the checkout before paying."
+  },
+  {
+    "category": "Shopping",
+    "sentence": "I am just looking, thank you.",
+    "meaning": "I am not ready to buy anything yet.",
+    "situation": "Say this when a shop worker asks if you need help."
+  },
+  {
+    "category": "Shopping",
+    "sentence": "Do you have this in a different size?",
+    "meaning": "I want this item in a larger or smaller size.",
+    "situation": "Ask this when clothes or shoes do not fit."
+  },
+  {
+    "category": "Shopping",
+    "sentence": "Where can I find the bread?",
+    "meaning": "I want to know where the bread is in the shop.",
+    "situation": "Ask a shop worker when you cannot find an item."
+  },
+  {
+    "category": "Shopping",
+    "sentence": "Could I have a receipt, please?",
+    "meaning": "I would like a paper or digital record of my purchase.",
+    "situation": "Ask this after you have paid."
+  },
+  {
+    "category": "Travel",
+    "sentence": "Where is the nearest bus stop?",
+    "meaning": "I want to know where I can catch a bus nearby.",
+    "situation": "Ask this when you need to find a bus stop."
+  },
+  {
+    "category": "Travel",
+    "sentence": "I would like a ticket to the city center.",
+    "meaning": "I want to buy a ticket that takes me to the city center.",
+    "situation": "Say this at a train or bus ticket desk."
+  },
+  {
+    "category": "Travel",
+    "sentence": "What time does the train leave?",
+    "meaning": "I want to know when the train starts its journey.",
+    "situation": "Ask this at a station or when checking a timetable."
+  },
+  {
+    "category": "Travel",
+    "sentence": "Could you help me find this address?",
+    "meaning": "I am asking you to help me get to this place.",
+    "situation": "Ask this when you are lost and have an address."
+  },
+  {
+    "category": "Travel",
+    "sentence": "I have a reservation under Lee.",
+    "meaning": "A booking was made using the name Lee.",
+    "situation": "Say this when checking in at a hotel."
+  },
+  {
+    "category": "Travel",
+    "sentence": "How long does the journey take?",
+    "meaning": "I want to know how much time the trip needs.",
+    "situation": "Ask this before or during a trip."
+  },
+  {
+    "category": "School",
+    "sentence": "May I borrow a pencil?",
+    "meaning": "I am politely asking to use a pencil for a short time.",
+    "situation": "Ask a classmate or teacher when you need a pencil."
+  },
+  {
+    "category": "School",
+    "sentence": "I do not understand this question.",
+    "meaning": "This question is not clear to me.",
+    "situation": "Tell your teacher when you need help with schoolwork."
+  },
+  {
+    "category": "School",
+    "sentence": "Could you explain that again, please?",
+    "meaning": "Please say or teach that one more time.",
+    "situation": "Ask your teacher when you need to hear an explanation again."
+  },
+  {
+    "category": "School",
+    "sentence": "When is the homework due?",
+    "meaning": "I want to know the date when the homework must be finished.",
+    "situation": "Ask your teacher or classmate about a homework deadline."
+  },
+  {
+    "category": "School",
+    "sentence": "I finished my assignment.",
+    "meaning": "I have completed my school task.",
+    "situation": "Tell your teacher after you complete your work."
+  },
+  {
+    "category": "School",
+    "sentence": "Can I work with a partner?",
+    "meaning": "I am asking if another student and I can do the task together.",
+    "situation": "Ask this when your class is starting an activity."
+  },
+  {
+    "category": "Workplace",
+    "sentence": "Could we schedule a meeting?",
+    "meaning": "I am asking to choose a time for us to meet and talk.",
+    "situation": "Use this when you need to talk about work with someone."
+  },
+  {
+    "category": "Workplace",
+    "sentence": "I will send you the file this afternoon.",
+    "meaning": "You will receive the file from me later today.",
+    "situation": "Say this to a coworker when you plan to share a file."
+  },
+  {
+    "category": "Workplace",
+    "sentence": "Could you please clarify this task?",
+    "meaning": "Please explain this work task so I can understand it.",
+    "situation": "Ask a teammate or manager when instructions are unclear."
+  },
+  {
+    "category": "Workplace",
+    "sentence": "I am available after lunch.",
+    "meaning": "I have time to meet or talk after I eat lunch.",
+    "situation": "Use this when someone asks when you are free."
+  },
+  {
+    "category": "Workplace",
+    "sentence": "Thank you for your feedback.",
+    "meaning": "I appreciate your comments about my work.",
+    "situation": "Say this after someone gives you advice or comments."
+  },
+  {
+    "category": "Workplace",
+    "sentence": "Let us discuss the next steps.",
+    "meaning": "Let us talk about what we should do next.",
+    "situation": "Use this when planning how to continue a work task."
+  },
+  {
+    "category": "Everyday conversations",
+    "sentence": "What would you like for dinner?",
+    "meaning": "I am asking what food you want to eat this evening.",
+    "situation": "Ask a family member or friend when planning dinner."
+  },
+  {
+    "category": "Everyday conversations",
+    "sentence": "Would you like a cup of tea?",
+    "meaning": "I am offering you some tea to drink.",
+    "situation": "Ask this when offering someone a drink."
+  },
+  {
+    "category": "Everyday conversations",
+    "sentence": "I am sorry I am late.",
+    "meaning": "I am saying sorry because I arrived after the planned time.",
+    "situation": "Say this when you arrive late to meet someone."
+  },
+  {
+    "category": "Everyday conversations",
+    "sentence": "Could you please speak more slowly?",
+    "meaning": "Please use a slower speed when you talk.",
+    "situation": "Ask this when it is hard to understand someone speaking quickly."
+  },
+  {
+    "category": "Everyday conversations",
+    "sentence": "That sounds like a good idea.",
+    "meaning": "I think your suggestion is a good one.",
+    "situation": "Say this when you agree with someone's suggestion."
+  },
+  {
+    "category": "Everyday conversations",
+    "sentence": "Could you help me, please?",
+    "meaning": "I am politely asking you to help me.",
+    "situation": "Use this when you need help with something."
+  }
+]
