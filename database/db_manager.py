@@ -1,10 +1,18 @@
+
+import os
 import sqlite3
 from contextlib import contextmanager
 from pathlib import Path
 from typing import Iterator, TypedDict
 
 
-DATABASE_PATH = Path(__file__).resolve().parent / "learning_progress.db"
+DATABASE_PATH = Path(
+    os.getenv(
+        "DATABASE_PATH",
+        str(Path(__file__).resolve().parent / "learning_progress.db")
+    )
+)
+
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS completed_activities (
@@ -131,7 +139,8 @@ def record_quiz_result(
         or score < 0
         or score > total_questions
     ):
-        raise ValueError("Quiz score must be between zero and the question total.")
+        raise ValueError(
+            "Quiz score must be between zero and the question total.")
 
     with get_connection(database_path) as connection:
         activity_id = _insert_completed_activity(
@@ -211,7 +220,8 @@ def get_progress_summary(
     return ProgressSummary(
         total_activities=sum(activity_counts_by_type.values()),
         quizzes_completed=len(quiz_attempts),
-        vocabulary_practices=activity_counts_by_type.get("vocabulary_practice", 0),
+        vocabulary_practices=activity_counts_by_type.get(
+            "vocabulary_practice", 0),
         average_quiz_score=average_quiz_score,
         activity_counts=activity_counts,
         quiz_attempts=quiz_attempts,

@@ -1,0 +1,36 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Git files
+.git/
+.gitignore
+
+# Editor settings
+.vscode/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing files
+tests/
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db

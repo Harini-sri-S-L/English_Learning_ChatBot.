@@ -78,3 +78,62 @@ English_Learning_ChatBot/
 The Python files contain the app's actions, the JSON files hold its learning content, and SQLite remembers learning activity. The grammar checker and conversation replies use simple rules, so they are beginner tools rather than complete grammar or AI systems.
 
 NLTK is included in `requirements.txt` as a free local language toolkit, but the current app's simple rules do not need it.
+
+## Docker Installation and Usage
+
+The English Learning Chatbot is containerized using Docker and is available on Docker Hub.
+
+### Prerequisites
+
+- Docker Desktop installed and running.
+
+### Pull the Docker Image
+
+```bash
+docker pull harinisri2006/english-learning-chatbot:latest
+```
+
+### Run the Application
+
+```bash
+docker run -d -p 127.0.0.1:8501:8501 --name english-chatbot -v english-chatbot-data:/app/storage -e DATABASE_PATH=/app/storage/learning_progress.db harinisri2006/english-learning-chatbot:latest
+```
+
+Open the application in your browser:
+
+http://localhost:8501
+
+### Persistent Data Storage
+
+The application uses SQLite and Docker volumes to preserve learning progress, vocabulary practice and quiz results even when the container is removed and recreated.
+
+### Build the Docker Image from Source
+
+```bash
+docker build -t english-learning-chatbot:1.1 .
+```
+
+### Stop the Application
+
+```bash
+docker stop english-chatbot
+```
+
+### Restart the Application
+
+```bash
+docker start english-chatbot
+```
+
+### Docker Hub
+
+- Repository: https://hub.docker.com/r/harinisri2006/english-learning-chatbot
+- Available tags: `1.1`, `latest`
+
+### Benefits of Docker Packaging
+
+- No manual Python installation required.
+- Automatic dependency setup.
+- Consistent application environment.
+- Persistent learning progress.
+- Easy distribution and deployment.
