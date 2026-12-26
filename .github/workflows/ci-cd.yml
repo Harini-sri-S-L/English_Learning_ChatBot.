@@ -1,4 +1,3 @@
-
 name: English Learning Chatbot CI/CD
 
 on:
@@ -66,3 +65,10 @@ jobs:
           tags: |
             harinisri2006/english-learning-chatbot:latest
             harinisri2006/english-learning-chatbot:${{ github.sha }}
+
+      - name: Trigger Render deployment
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          curl --fail --silent --show-error --output /dev/null --request POST "$RENDER_DEPLOY_HOOK"
+          echo "Render deployment triggered successfully."
