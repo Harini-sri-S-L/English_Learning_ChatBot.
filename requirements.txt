@@ -1,2 +1,7 @@
 streamlit
 nltk
+qdrant-client==1.21.0
+python-dotenv==1.2.5
+huggingface_hub==2.8.0
+tokenizers==0.21.4
+google-genai==3.12.0

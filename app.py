@@ -1,5 +1,7 @@
 import streamlit as st
 
+from rag.tutor_ui import render_ai_tutor
+
 from chatbot.conversation import get_response
 from chatbot.daily_sentences import (
     CATEGORIES,
@@ -172,6 +174,46 @@ st.markdown(
         [data-testid="stAlert"] * {
             color: var(--cream) !important;
         }
+/* Fix chat message text contrast */
+
+[data-testid="stChatMessage"] {
+    background-color: #173B65 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #2878D0;
+    border-radius: 12px;
+}
+
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"],
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] *,
+[data-testid="stChatMessage"] [data-testid="stCaptionContainer"],
+[data-testid="stChatMessage"] [data-testid="stCaptionContainer"] * {
+    color: #FFFFFF !important;
+}
+
+/* Fix learning source expander contrast */
+
+[data-testid="stChatMessage"] [data-testid="stExpander"] {
+    background-color: #214B78 !important;
+    border-radius: 8px;
+}
+
+[data-testid="stChatMessage"] [data-testid="stExpander"] * {
+    color: #FFFFFF !important;
+}
+
+/* Fix chat input contrast */
+
+[data-testid="stChatInput"] textarea {
+    background-color: #173B65 !important;
+    color: #FFFFFF !important;
+    caret-color: #FFFFFF !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #D6E8FF !important;
+    opacity: 1 !important;
+}
+
 
         .welcome-card {
             padding: 2rem;
@@ -207,6 +249,7 @@ PAGES = {
     "Grammar Quiz": "Answer grammar questions and check your score.",
     "Daily English Sentences": "Learn useful sentences for everyday situations.",
     "Learning Progress": "Review your learning activities and quiz results.",
+    "AI English Tutor": "Learn English with AI-powered answers and learning sources.",
 }
 
 
@@ -240,7 +283,8 @@ if selected_page == "Home":
     progress_columns[0].metric(
         "Activities completed", progress["total_activities"]
     )
-    progress_columns[1].metric("Quizzes completed", progress["quizzes_completed"])
+    progress_columns[1].metric(
+        "Quizzes completed", progress["quizzes_completed"])
     progress_columns[2].metric(
         "Vocabulary practices", progress["vocabulary_practices"]
     )
@@ -255,11 +299,14 @@ if selected_page == "Home":
     module_names = list(PAGES.keys())[1:]
     for start in range(0, len(module_names), 3):
         columns = st.columns(3)
-        for column, module_name in zip(columns, module_names[start : start + 3]):
+        for column, module_name in zip(columns, module_names[start: start + 3]):
             with column:
                 with st.container(border=True):
                     st.markdown(f"### {module_name}")
                     st.write(PAGES[module_name])
+elif selected_page == "AI English Tutor":
+    render_ai_tutor()
+
 elif selected_page == "English Conversation":
     st.title(selected_page)
     st.write(
@@ -347,7 +394,8 @@ elif selected_page == "Grammar Quiz":
     st.title(selected_page)
     st.write("Choose the best answer for each question, then check your results.")
 
-    quiz_size = st.selectbox("How many questions would you like?", (10, 25, 50))
+    quiz_size = st.selectbox(
+        "How many questions would you like?", (10, 25, 50))
     questions = load_quiz_questions()[:quiz_size]
 
     with st.form("grammar_quiz_form"):
@@ -414,7 +462,8 @@ elif selected_page == "Grammar Correction":
             st.warning("Please write a sentence first.")
         else:
             grammar_result = correct_sentence(sentence)
-            record_completed_activity("grammar_correction", "Grammar correction")
+            record_completed_activity(
+                "grammar_correction", "Grammar correction")
             st.session_state.grammar_result = grammar_result
 
     result = st.session_state.get("grammar_result")
@@ -439,7 +488,8 @@ elif selected_page == "Daily English Sentences":
 
     daily_sentences = load_daily_sentences()
     category = st.selectbox("Choose a situation", CATEGORIES)
-    sentences_for_category = get_sentences_for_category(daily_sentences, category)
+    sentences_for_category = get_sentences_for_category(
+        daily_sentences, category)
     sentence_text = st.selectbox(
         "Choose a sentence",
         [sentence["sentence"] for sentence in sentences_for_category],
@@ -523,5 +573,5 @@ elif selected_page == "Learning Progress":
         )
 else:
     st.title(selected_page)
-    st.info(f"{PAGES[selected_page]} This section will be added in a later stage.")
-
+    st.info(
+        f"{PAGES[selected_page]} This section will be added in a later stage.")

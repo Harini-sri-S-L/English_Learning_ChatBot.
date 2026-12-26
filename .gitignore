@@ -19,3 +19,8 @@ database/*.db
 
 # Editor
 .vscode/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
